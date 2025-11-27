@@ -1,0 +1,21 @@
+{
+    "labels": ["Enero", "Febrero", "Marzo", "Abril"],
+    "datasets": [
+        {
+            "label": "Ventas 2024",
+            "data": [1200, 900, 1500, 1700]
+        },
+        {
+            "label": "Ventas 2023",
+            "data": [1000, 850, 1300, 1600]
+        },
+        {
+            "label": "Ventas 2022",
+            "data": [950, 800, 1200, 1400]
+        },
+        {
+            "label": "Ventas 2021",
+            "data": [900, 750, 1100, 1300]
+        }
+    ]
+}

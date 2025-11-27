@@ -1,0 +1,21 @@
+{
+    "labels": ["Nuevos", "Recurrentes", "Inactivos"],
+    "datasets": [
+        {
+            "label": "2024",
+            "data": [34, 20, 12]
+        },
+        {
+            "label": "2023",
+            "data": [28, 18, 15]
+        },
+        {
+            "label": "2022",
+            "data": [25, 15, 20]
+        },
+        {
+            "label": "2021",
+            "data": [20, 10, 25]
+        }
+    ]
+}

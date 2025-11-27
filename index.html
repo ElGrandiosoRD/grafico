@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard Comparativo</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="tabs">
+    <div class="tab active" onclick="loadData('ventas.json', this)">Ventas</div>
+    <div class="tab" onclick="loadData('clientes.json', this)">Clientes</div>
+    <div class="tab" onclick="loadData('productos.json', this)">Productos</div>
+</div>
+
+<div class="container">
+
+    <button id="changeTypeBtn" onclick="changeChartType()">Cambiar tipo de gráfico</button>
+
+    <div class="chart-wrapper">
+        <canvas id="myChart"></canvas>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+

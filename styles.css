@@ -1,0 +1,51 @@
+    body {
+        font-family: Arial;
+        margin: 0;
+        background: #f2f2f2;
+    }
+
+    .tabs {
+        display: flex;
+        background: #222;
+        padding: 10px;
+    }
+
+    .tab {
+        color: white;
+        padding: 10px 20px;
+        cursor: pointer;
+        background: #444;
+        margin-right: 5px;
+        border-radius: 5px;
+    }
+
+    .tab.active {
+        background: #1E90FF;
+    }
+
+    .container {
+        padding: 20px;
+        text-align: center;
+    }
+
+    #changeTypeBtn {
+        padding: 10px 18px;
+        background: #1e90ff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-bottom: 15px;
+        font-size: 16px;
+    }
+
+    .chart-wrapper {
+        position: relative;
+        width: 100%;
+        max-width: 1200px;
+        height: 70vh;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+    }

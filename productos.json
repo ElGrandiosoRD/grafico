@@ -1,0 +1,25 @@
+{
+    "labels": ["Camisas", "Pantalones", "Zapatos"],
+    "datasets": [
+        {
+            "label": "Stock Actual",
+            "data": [150, 90, 45]
+        },
+        {
+            "label": "Ventas Mensuales",
+            "data": [70, 50, 22]
+        },
+        {
+            "label": "Devoluciones Mensuales",
+            "data": [5, 3, 1]
+        },
+        {
+            "label": "Pedidos Pendientes",
+            "data": [30, 20, 10]
+        },
+        {
+            "label": "Productos en Oferta",
+            "data": [20, 15, 5]
+        }
+    ]
+}
